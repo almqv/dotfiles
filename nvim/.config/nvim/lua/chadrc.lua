@@ -6,8 +6,8 @@
 local M = {}
 
 M.base46 = {
-  theme = "onenord",
-  theme_toggle = { "onenord", "everforest_light" },
+  theme = "gruvchad",
+  theme_toggle = { "gruvchad", "everforest_light" },
 
   -- hl_override = {
   --   Comment = { italic = true },

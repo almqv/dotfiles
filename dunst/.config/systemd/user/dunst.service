@@ -1,0 +1,12 @@
+[Unit]
+Description=Dunst notification daemon
+Documentation=man:dunst(1)
+
+[Service]
+Type=dbus
+BusName=org.freedesktop.Notifications
+# dunst from apt (/usr/bin) or `nix profile install nixpkgs#dunst`
+Environment=PATH=%h/.nix-profile/bin:/usr/local/bin:/usr/bin
+ExecStart=/usr/bin/env dunst
+ExecReload=/usr/bin/env dunstctl reload
+Slice=session.slice
