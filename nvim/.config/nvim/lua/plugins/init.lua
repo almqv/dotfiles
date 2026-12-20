@@ -12,8 +12,15 @@ return {
     end,
   },
 
+  -- NvChad v2.5 targets the nvim-treesitter `main` rewrite, which needs Neovim >= 0.12.
+  -- Neovim here is 0.11 (nix), so stay on the frozen `master` branch and its classic setup.
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "master",
+    build = ":TSUpdate",
+    config = function(_, opts)
+      require("nvim-treesitter.configs").setup(opts)
+    end,
     opts = {
       ensure_installed = {
         "vim",
@@ -34,6 +41,10 @@ return {
         "vhdl",
         "scala",
         "verilog",
+      },
+      highlight = {
+        enable = true,
+        use_languagetree = true,
       },
       indent = {
         enable = true,
