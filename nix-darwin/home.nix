@@ -247,6 +247,18 @@
       # `ssh dev` (see ~/.ssh/config): tmux session group "dev" on zetta,
       # own view per terminal, self-destructs on detach, auto port-forwarding
       z = "ssh dev";
+
+      # Everything vi-ish opens Neovim...
+      v = "nvim";
+      vi = "nvim";
+      vim = "nvim";
+      view = "nvim -R";
+      vimdiff = "nvim -d";
+      # ...and a leading dot gets macOS's original back
+      ".vi" = "/usr/bin/vi";
+      ".vim" = "/usr/bin/vim";
+      ".view" = "/usr/bin/view";
+      ".vimdiff" = "/usr/bin/vimdiff";
     };
     oh-my-zsh = {
       enable = true;
