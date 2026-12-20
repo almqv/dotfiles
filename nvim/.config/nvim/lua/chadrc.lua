@@ -5,6 +5,8 @@
 ---@type ChadrcConfig
 local M = {}
 
+-- Colors are inherited from the terminal (colors/terminal.lua, lua/termcolors.lua);
+-- base46 themes below are not applied, so the theme picker has no effect.
 M.base46 = {
   theme = "onenord",
   theme_toggle = { "onenord", "everforest_light" },
@@ -16,10 +18,13 @@ M.base46 = {
 }
 
 -- M.nvdash = { load_on_startup = true }
--- M.ui = {
---   tabufline = {
---     lazyload = false
---   }
--- }
+
+M.ui = {
+  -- plain text statusline, like vi's ruler
+  statusline = { theme = "vscode" },
+  -- tabufline = {
+  --   lazyload = false
+  -- }
+}
 
 return M
