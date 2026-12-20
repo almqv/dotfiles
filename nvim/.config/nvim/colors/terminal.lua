@@ -146,6 +146,10 @@ local groups = {
   CmpDocBorder = { fg = 8 },
 
   TelescopeBorder = { fg = 8 },
+
+  -- indent guides (NvChad's indent-blankline setup refuses to start without these)
+  IblChar = { fg = 0 },
+  IblScopeChar = { fg = 8 },
 }
 
 for name, o in pairs(groups) do
