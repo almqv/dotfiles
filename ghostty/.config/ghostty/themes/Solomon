@@ -1,0 +1,37 @@
+# Solomon — sampled from ~/Pictures/Wallpapers/Cyan Dithered Lattice Terminal.png
+# Pure black (darkest pixel), neutral concrete greys, and the sphere's
+# orange/amber lights; teal kept for the cyan/blue/green accents only.
+
+background = #000000
+foreground = #c9cbc8
+
+cursor-color = #f36c24
+cursor-text = #000000
+
+selection-background = #2f2f2e
+selection-foreground = #e6e5df
+
+# black
+palette = 0=#1b1b1a
+palette = 8=#777874
+# red
+palette = 1=#e56452
+palette = 9=#fc8a61
+# green
+palette = 2=#7cbd89
+palette = 10=#9ad9a7
+# yellow
+palette = 3=#e9b452
+palette = 11=#fbd276
+# blue
+palette = 4=#67a6d5
+palette = 12=#8cc5f0
+# magenta
+palette = 5=#bc89c3
+palette = 13=#d9abe0
+# cyan
+palette = 6=#57bebe
+palette = 14=#84dcdb
+# white
+palette = 7=#acaeab
+palette = 15=#e6e5df
