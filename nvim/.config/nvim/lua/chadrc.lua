@@ -8,8 +8,8 @@ local M = {}
 -- Colors are inherited from the terminal (colors/terminal.lua, lua/termcolors.lua);
 -- base46 themes below are not applied, so the theme picker has no effect.
 M.base46 = {
-  theme = "onenord",
-  theme_toggle = { "onenord", "everforest_light" },
+  theme = "gruvchad",
+  theme_toggle = { "gruvchad", "everforest_light" },
 
   -- hl_override = {
   --   Comment = { italic = true },

@@ -80,6 +80,12 @@ key(mod, "Print", ewm.spawn, screenshot)
 -- Apple keyboards have no Print key; F13 (keycode 191) produces XF86Tools
 key(mod .. "+Shift", "XF86Tools", ewm.spawn, screenshot)
 
+-- notifications (dunst)
+key(mod, "n", ewm.spawn, { "dunstctl", "close" })
+key(mod .. "+Shift", "n", ewm.spawn, { "dunstctl", "close-all" })
+key(mod, "grave", ewm.spawn, { "dunstctl", "history-pop" })
+key(mod .. "+Control", "n", ewm.spawn, { "dunstctl", "set-paused", "toggle" })
+
 -- windows
 key(mod, "b", ewm.togglebar)
 key(mod, "j", ewm.focusstack, 1)
