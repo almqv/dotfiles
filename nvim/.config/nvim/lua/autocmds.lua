@@ -14,3 +14,11 @@ autocmd({ "BufRead", "BufNewFile" }, {
     vim.bo.filetype = "systemverilog"
   end,
 })
+
+-- egglog files are s-expressions: treat them as lisp
+autocmd({ "BufRead", "BufNewFile" }, {
+  pattern = "*.egg",
+  callback = function()
+    vim.bo.filetype = "lisp"
+  end,
+})

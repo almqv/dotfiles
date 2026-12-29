@@ -5,7 +5,7 @@ theme = dark:Solomon,light:Onenord Light
 font-size = 11
 
 # Dark glass: wallpaper shows through, blurred
-background-opacity = 0.7
+background-opacity = 0.75
 background-blur = 60
 
 # Every new window opens at 140 columns x 40 rows

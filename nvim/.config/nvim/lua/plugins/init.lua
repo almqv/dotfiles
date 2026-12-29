@@ -41,6 +41,7 @@ return {
         "vhdl",
         "scala",
         "verilog",
+        "commonlisp", -- filetype `lisp`: .lisp, .lsp, .asd, .el, .egg (autocmds.lua)
       },
       highlight = {
         enable = true,
